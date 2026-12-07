@@ -34,12 +34,12 @@ Beberapa kolom yang digunakan:
 5. Membuat visualisasi hasil analisis.
 
 ## File
-`train.csv`: Dataset asli sebelum dibersihkan.
-`titanic_cleaned.csv`: Dataset yang sudah melalui proses data cleaning.
-`data_cleaning.py` : Kode Python untuk proses data cleaning.
-`exploratory_data_analyst.py`: Kode Python untuk proses pengolahan dan analisis data.
-`README.md`: Dokumentasi proyek.
-`requirements.txt`: Daftar library Python yang digunakan
+- `train.csv`: Dataset asli sebelum dibersihkan.
+- `titanic_cleaned.csv`: Dataset yang sudah melalui proses data cleaning.
+- `data_cleaning.py` : Kode Python untuk proses data cleaning.
+- `exploratory_data_analyst.py`: Kode Python untuk proses pengolahan dan analisis data.
+- `README.md`: Dokumentasi proyek.
+- `requirements.txt`: Daftar library Python yang digunakan
 
 ## Hasil Analisis
 Analisis dilakukan untuk menemukan pola keselamatan penumpang berdasarkan kelas, jenis kelamin, usia, dan faktor lainnya.
